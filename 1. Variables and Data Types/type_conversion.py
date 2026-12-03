@@ -4,7 +4,7 @@ num1 = int("100")
 num2 = int("200")
 
 print(num1 + num2)
-
+printf("adding of numbers")
 print(num1,type(num1))
 print(num2,type(num2))
 
